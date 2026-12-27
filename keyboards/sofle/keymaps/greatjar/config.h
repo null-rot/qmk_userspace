@@ -13,3 +13,8 @@
 
 // Encoders were running backwards: flip so clockwise matches the encoder map
 #define ENCODER_DIRECTION_FLIP
+
+// These encoders make 4 steps per notch. The board default of 2 sent every
+// key twice per notch (once halfway, once as it settled into place)
+#undef ENCODER_RESOLUTION
+#define ENCODER_RESOLUTION 4
